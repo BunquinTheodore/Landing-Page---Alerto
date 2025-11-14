@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alerto - Disaster Monitoring & Early Warning System | Project Presentation</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <div class="logo">
+                    <i class="fas fa-shield-alt"></i>
+                    <span>Alerto</span>
+                </div>
+            </div>
+            <div class="nav-menu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#overview" class="nav-link">Overview</a>
+                <a href="#features" class="nav-link">Features</a>
+                <a href="#technology" class="nav-link">Technology</a>
+                <a href="#business" class="nav-link">Business Model</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <div class="hero-badge">
+                        <i class="fas fa-award"></i>
+                        <span>Disaster Monitoring Innovation</span>
+                    </div>
+                    <h1 class="hero-title">
+                        <span class="gradient-text">Alerto</span><br>
+                        Disaster Monitoring & Early Warning System
+                    </h1>
+                    <p class="hero-description">
+                        A comprehensive AI-powered platform that combines real-time weather monitoring, 
+                        community-driven reporting, and advanced storm tracking to protect Filipino communities 
+                        through early warning systems and data-driven disaster preparedness.
+                    </p>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <div class="stat-number">13</div>
+                            <div class="stat-label">Free APIs Integrated</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">7-Day</div>
+                            <div class="stat-label">Storm Prediction</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">AI</div>
+                            <div class="stat-label">Report Verification</div>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+        </section>
+
+        <!-- System Overview Section -->
+        <section id="overview" class="overview-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Complete System Overview</h2>
+                    <p class="section-subtitle">
+                        A unified platform combining multiple data sources and AI verification 
+                        for comprehensive disaster monitoring and early warning capabilities.
+                    </p>
+                </div>
+
+                <div class="overview-grid">
+                    <div class="overview-card">
+                        <div class="card-icon weather">
+                            <i class="fas fa-cloud-sun-rain"></i>
+                        </div>
+                        <h3>Real-Time Weather Engine</h3>
+                        <p>OpenWeather API integration providing current conditions, hourly forecasts, and 7-day predictions for accurate weather monitoring and report verification.</p>
+                        <ul class="feature-list">
+                            <li>Current weather conditions</li>
+                            <li>Hourly & 7-day forecasts</li>
+                            <li>Rain, wind, humidity tracking</li>
+                            <li>Early warning (48-72 hours)</li>
+                        </ul>
+                    </div>
+
+                    <div class="overview-card">
+                        <div class="card-icon storm">
+                            <i class="fas fa-hurricane"></i>
+                        </div>
+                        <h3>Storm Tracking & Prediction</h3>
+                        <p>NOAA + JTWC integration for comprehensive typhoon tracking with 48h to 168h forecast cones and wind probability analysis.</p>
+                        <ul class="feature-list">
+                            <li>Typhoon track visualization</li>
+                            <li>48h/72h/120h/168h projections</li>
+                            <li>Wind probability mapping</li>
+                            <li>Satellite imagery overlay</li>
+                        </ul>
+                    </div>
+
+                    <div class="overview-card">
+                        <div class="card-icon ai">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <h3>AI Verification Engine</h3>
+                        <p>CLIP and DistilBERT models from Hugging Face for intelligent image-text matching and spam detection in community reports.</p>
+                        <ul class="feature-list">
+                            <li>Image-text relevance checking</li>
+                            <li>Spam & gibberish detection</li>
+                            <li>Report categorization</li>
+                            <li>Weather consistency validation</li>
+                        </ul>
+                    </div>
+
+                    <div class="overview-card">
+                        <div class="card-icon location">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <h3>Geolocation & Validation</h3>
+                        <p>OpenStreetMap Nominatim API and Philippines GeoJSON for accurate location verification and LGU assignment.</p>
+                        <ul class="feature-list">
+                            <li>Address to coordinates conversion</li>
+                            <li>Philippines boundary validation</li>
+                            <li>Barangay/city verification</li>
+                            <li>Fake location prevention</li>
+                        </ul>
+                    </div>
+
+                    <div class="overview-card">
+                        <div class="card-icon satellite">
+                            <i class="fas fa-satellite"></i>
+                        </div>
+                        <h3>Satellite Visualization</h3>
+                        <p>NASA GIBS/Worldview integration for real-time cloud movement, infrared storm views, and comprehensive map overlays.</p>
+                        <ul class="feature-list">
+                            <li>Real-time cloud imagery</li>
+                            <li>Infrared storm visualization</li>
+                            <li>Typhoon tracking overlays</li>
+                            <li>Multi-layer map support</li>
+                        </ul>
+                    </div>
+
+                    <div class="overview-card">
+                        <div class="card-icon alerts">
+                            <i class="fas fa-bell"></i>
+                        </div>
+                        <h3>Multi-Hazard Alert System</h3>
+                        <p>GDACS global alerts, PHIVOLCS earthquake data, and PAGASA advisories for comprehensive hazard monitoring.</p>
+                        <ul class="feature-list">
+                            <li>Cyclone & earthquake alerts</li>
+                            <li>Tsunami & flood warnings</li>
+                            <li>Local PAGASA advisories</li>
+                            <li>Color-coded risk levels</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section id="features" class="features-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Core Features & Capabilities</h2>
+                    <p class="section-subtitle">
+                        Comprehensive disaster monitoring with AI-powered verification, 
+                        real-time tracking, and community-driven early warning systems.
+                    </p>
+                </div>
+
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h3>Community Report Verification</h3>
+                        <p>AI-powered system using CLIP and DistilBERT for intelligent verification of community-submitted disaster reports.</p>
+                        <div class="feature-details">
+                            <div class="detail-item">
+                                <i class="fas fa-check"></i>
+                                <span>Image-text matching verification</span>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-check"></i>
+                                <span>Spam and gibberish detection</span>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-check"></i>
+                                <span>Weather consistency checking</span>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-check"></i>
+                                <span>Location validation</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-eye"></i>
+                        </div>
+                        <h3>Real-Time Dashboard</h3>
+                        <p>Comprehensive command center for mayors, governors, and LGU officials with live monitoring capabilities.</p>
+                        <div class="feature-details">
+                            <div class="detail-item">
+                                <i class="fas fa-check"></i>
+                                <span>Storm tracking (7 days)</span>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-check"></i>
+                                <span>Weather radar integration</span>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-check"></i>
+                                <span>Satellite map overlays</span>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-check"></i>
+                                <span>Multi-hazard alert system</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-bell"></i>
+                        </div>
+                        <h3>Early Warning System</h3>
+                        <p>Advanced prediction system providing 24-48 hour forecasts with 7-day typhoon path visualization.</p>
+                        <div class="feature-details">
+                            <div class="detail-item">
+                                <i class="fas fa-check"></i>
+                                <span>48-72h storm forecasts</span>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-check"></i>
+                                <span>Flood probability analysis</span>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-check"></i>
+                                <span>High-wind alerts</span>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-check"></i>
+                                <span>Earthquake notifications</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technology Section -->
+        <section id="technology" class="technology-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Technology Stack & APIs</h2>
+                    <p class="section-subtitle">
+                        Built with cutting-edge technologies and integrated with 13 free APIs 
+                        for comprehensive disaster monitoring capabilities.
+                    </p>
+                </div>
+
+                <div class="tech-categories">
+                    <div class="tech-category">
+                        <h3>Weather & Storm Data</h3>
+                        <div class="api-grid">
+                            <div class="api-card">
+                                <div class="api-icon weather">
+                                    <i class="fas fa-cloud"></i>
+                                </div>
+                                <div class="api-info">
+                                    <h4>OpenWeather API</h4>
+                                    <p>Current weather, forecasts, alerts</p>
+                                    <span class="api-status free">Free Tier</span>
+                                </div>
+                            </div>
+                            <div class="api-card">
+                                <div class="api-icon storm">
+                                    <i class="fas fa-hurricane"></i>
+                                </div>
+                                <div class="api-info">
+                                    <h4>NOAA + JTWC</h4>
+                                    <p>Typhoon tracking, storm cones</p>
+                                    <span class="api-status free">Free</span>
+                                </div>
+                            </div>
+                            <div class="api-card">
+                                <div class="api-icon local">
+                                    <i class="fas fa-flag"></i>
+                                </div>
+                                <div class="api-info">
+                                    <h4>PAGASA Data</h4>
+                                    <p>Local PH weather advisories</p>
+                                    <span class="api-status free">Free</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="tech-category">
+                        <h3>AI & Machine Learning</h3>
+                        <div class="api-grid">
+                            <div class="api-card">
+                                <div class="api-icon ai">
+                                    <i class="fas fa-brain"></i>
+                                </div>
+                                <div class="api-info">
+                                    <h4>Hugging Face CLIP</h4>
+                                    <p>Image-text matching verification</p>
+                                    <span class="api-status free">Free</span>
+                                </div>
+                            </div>
+                            <div class="api-card">
+                                <div class="api-icon text">
+                                    <i class="fas fa-language"></i>
+                                </div>
+                                <div class="api-info">
+                                    <h4>DistilBERT</h4>
+                                    <p>Text classification, spam detection</p>
+                                    <span class="api-status free">Free</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="tech-category">
+                        <h3>Emergency & Hazard Data</h3>
+                        <div class="api-grid">
+                            <div class="api-card">
+                                <div class="api-icon alert">
+                                    <i class="fas fa-exclamation-triangle"></i>
+                                </div>
+                                <div class="api-info">
+                                    <h4>GDACS Alerts</h4>
+                                    <p>Global disaster coordination</p>
+                                    <span class="api-status free">Free</span>
+                                </div>
+                            </div>
+                            <div class="api-card">
+                                <div class="api-icon earthquake">
+                                    <i class="fas fa-house-damage"></i>
+                                </div>
+                                <div class="api-info">
+                                    <h4>PHIVOLCS Feed</h4>
+                                    <p>Real-time earthquake data</p>
+                                    <span class="api-status free">Free</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tech-summary">
+                    <div class="summary-card">
+                        <div class="summary-icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <h3>Frontend Technologies</h3>
+                        <p>HTML5, CSS3, JavaScript ES6+, Leaflet.js for interactive mapping</p>
+                    </div>
+                    <div class="summary-card">
+                        <div class="summary-icon">
+                            <i class="fas fa-server"></i>
+                        </div>
+                        <h3>Data Integration</h3>
+                        <p>RESTful APIs, JSON processing, real-time data synchronization</p>
+                    </div>
+                    <div class="summary-card">
+                        <div class="summary-icon">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                        <h3>Responsive Design</h3>
+                        <p>Mobile-first approach, cross-platform compatibility</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Business Model Section -->
+        <section id="business" class="business-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Business Model & Implementation</h2>
+                    <p class="section-subtitle">
+                        Sustainable approach to disaster monitoring with free community access 
+                        and strategic partnerships for nationwide deployment.
+                    </p>
+                </div>
+
+                <div class="business-grid">
+                    <div class="business-card access">
+                        <div class="business-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h3>Access & Monetization</h3>
+                        <div class="business-details">
+                            <div class="detail-row">
+                                <span class="label">Community Access:</span>
+                                <span class="value free">Free for all users</span>
+                            </div>
+                            <div class="detail-row">
+                                <span class="label">NGO/Enterprise:</span>
+                                <span class="value premium">Licensing (TBD)</span>
+                            </div>
+                            <div class="detail-row">
+                                <span class="label">LGU Integration:</span>
+                                <span class="value partnership">Partnership Model</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="business-card partnerships">
+                        <div class="business-icon">
+                            <i class="fas fa-handshake"></i>
+                        </div>
+                        <h3>Strategic Partnerships</h3>
+                        <div class="partnership-list">
+                            <div class="partnership-item">
+                                <i class="fas fa-cloud-sun"></i>
+                                <div>
+                                    <h4>PAGASA</h4>
+                                    <p>Real-time weather data integration</p>
+                                </div>
+                            </div>
+                            <div class="partnership-item">
+                                <i class="fas fa-building"></i>
+                                <div>
+                                    <h4>Local Government Units</h4>
+                                    <p>Implementation support & training</p>
+                                </div>
+                            </div>
+                            <div class="partnership-item">
+                                <i class="fas fa-graduation-cap"></i>
+                                <div>
+                                    <h4>Academic Institutions</h4>
+                                    <p>Research collaboration & validation</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="business-card value">
+                        <div class="business-icon">
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <h3>Core Value Proposition</h3>
+                        <div class="value-list">
+                            <div class="value-item">
+                                <i class="fas fa-bell"></i>
+                                <span>Early warnings for class suspension</span>
+                            </div>
+                            <div class="value-item">
+                                <i class="fas fa-vote-yea"></i>
+                                <span>Community-driven proposals</span>
+                            </div>
+                            <div class="value-item">
+                                <i class="fas fa-network-wired"></i>
+                                <span>Decentralized control system</span>
+                            </div>
+                            <div class="value-item">
+                                <i class="fas fa-shield-alt"></i>
+                                <span>Proactive disaster preparedness</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="business-card scalability">
+                        <div class="business-icon">
+                            <i class="fas fa-expand-arrows-alt"></i>
+                        </div>
+                        <h3>Scalability & Growth</h3>
+                        <div class="growth-phases">
+                            <div class="phase">
+                                <div class="phase-number">1</div>
+                                <div class="phase-content">
+                                    <h4>Pilot Implementation</h4>
+                                    <p>Metro Manila & key cities</p>
+                                </div>
+                            </div>
+                            <div class="phase">
+                                <div class="phase-number">2</div>
+                                <div class="phase-content">
+                                    <h4>Regional Expansion</h4>
+                                    <p>Major provinces & regions</p>
+                                </div>
+                            </div>
+                            <div class="phase">
+                                <div class="phase-number">3</div>
+                                <div class="phase-content">
+                                    <h4>Nationwide Rollout</h4>
+                                    <p>All LGUs with customization</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="roadmap">
+                    <h3>Development Roadmap</h3>
+                    <div class="roadmap-timeline">
+                        <div class="timeline-item completed">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <h4>Phase 1: Foundation</h4>
+                                <p>Core platform development, API integration, basic AI verification</p>
+                                <span class="timeline-status">Completed</span>
+                            </div>
+                        </div>
+                        <div class="timeline-item current">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <h4>Phase 2: Enhancement</h4>
+                                <p>Advanced AI models, mobile app, SMS integration</p>
+                                <span class="timeline-status">In Progress</span>
+                            </div>
+                        </div>
+                        <div class="timeline-item future">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <h4>Phase 3: Expansion</h4>
+                                <p>IoT sensors, ML predictions, multi-language support</p>
+                                <span class="timeline-status">Planned</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>

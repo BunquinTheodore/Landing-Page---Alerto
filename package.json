@@ -1,0 +1,81 @@
+{
+  "name": "alerto-disaster-monitoring",
+  "version": "1.0.0",
+  "description": "Disaster Monitoring & Early Warning System for LGUs and Communities",
+  "main": "index.html",
+  "scripts": {
+    "start": "serve -s . -p 8000",
+    "dev": "live-server --port=8000 --open=/",
+    "build": "npm run minify",
+    "minify": "npm run minify-css && npm run minify-js",
+    "minify-css": "cleancss -o dist/styles.min.css styles.css",
+    "minify-js": "uglifyjs script.js config.js -o dist/script.min.js",
+    "test": "echo \"No tests specified\" && exit 0",
+    "lint": "eslint script.js config.js",
+    "format": "prettier --write *.html *.css *.js *.md"
+  },
+  "keywords": [
+    "disaster-monitoring",
+    "early-warning-system",
+    "weather-tracking",
+    "community-reporting",
+    "emergency-management",
+    "philippines",
+    "lgu",
+    "pagasa",
+    "noaa",
+    "typhoon-tracking"
+  ],
+  "author": "Alerto Development Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/alerto-disaster-monitoring.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-username/alerto-disaster-monitoring/issues"
+  },
+  "homepage": "https://your-username.github.io/alerto-disaster-monitoring/",
+  "devDependencies": {
+    "clean-css-cli": "^5.6.2",
+    "eslint": "^8.50.0",
+    "live-server": "^1.2.2",
+    "prettier": "^3.0.3",
+    "serve": "^14.2.1",
+    "uglify-js": "^3.17.4"
+  },
+  "dependencies": {
+    "leaflet": "^1.9.4"
+  },
+  "engines": {
+    "node": ">=14.0.0",
+    "npm": ">=6.0.0"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead"
+  ],
+  "eslintConfig": {
+    "env": {
+      "browser": true,
+      "es2021": true
+    },
+    "extends": "eslint:recommended",
+    "parserOptions": {
+      "ecmaVersion": 12,
+      "sourceType": "module"
+    },
+    "rules": {
+      "no-unused-vars": "warn",
+      "no-console": "off"
+    }
+  },
+  "prettier": {
+    "semi": true,
+    "trailingComma": "es5",
+    "singleQuote": true,
+    "printWidth": 80,
+    "tabWidth": 2
+  }
+}
