@@ -15,6 +15,7 @@ class AlertoPortfolio {
         this.initAnimations();
         this.initInteractiveElements();
         this.initResponsiveFeatures();
+        this.initScrollFeatures();
     }
 
     // Navigation System
@@ -257,6 +258,46 @@ class AlertoPortfolio {
                 heroStats.style.gap = '3rem';
             }
         }
+    }
+
+    // Scroll Features
+    initScrollFeatures() {
+        this.initScrollProgress();
+        this.initScrollToTop();
+    }
+
+    initScrollProgress() {
+        const progressBar = document.querySelector('.scroll-progress');
+        if (!progressBar) return;
+
+        window.addEventListener('scroll', () => {
+            const scrollTop = window.pageYOffset;
+            const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+            const scrollPercent = (scrollTop / docHeight) * 100;
+            progressBar.style.width = scrollPercent + '%';
+        });
+    }
+
+    initScrollToTop() {
+        const scrollButton = document.querySelector('.scroll-to-top');
+        if (!scrollButton) return;
+
+        // Show/hide button based on scroll position
+        window.addEventListener('scroll', () => {
+            if (window.pageYOffset > 300) {
+                scrollButton.classList.add('visible');
+            } else {
+                scrollButton.classList.remove('visible');
+            }
+        });
+
+        // Scroll to top functionality
+        scrollButton.addEventListener('click', () => {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
     }
 
     // Utility Functions
